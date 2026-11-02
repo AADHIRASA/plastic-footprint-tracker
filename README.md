@@ -3,8 +3,8 @@
 
 A simple interactive tool that estimates daily single-use plastic footprint from 5 quick questions. Built with AI assistance for a community health awareness programme.
 
-Live tool: tinyurl.com/yh59y4x5
-Source code: github.com/AADHIRASA/plastic-footprint-tracker
+Live tool: https://tinyurl.com/yh59y4x5
+Source code: https://aadhirasa.github.io/plastic-footprint-tracker/
 
 ---
 
@@ -37,4 +37,4 @@ IMPACT.md — Campaign reach and participant metrics
 
 ---
 
-Built as a CS50x final project with AI-assisted guidance. All code, testing, design, and documentation personally reviewed.
+Specifically built for community awareness program - 'Single-Use Plastics: Towards a Sustainable Future' with AI-assisted guidance. All code, testing, design, and documentation personally reviewed.
