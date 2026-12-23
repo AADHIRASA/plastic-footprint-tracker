@@ -3,7 +3,7 @@
 ## Campaign
 
 **Programme:** Single-Use Plastics: Towards a Sustainable Future  
-**Date:** 10 July 2026 (International Plastic Bag Free Day)  
+**Date:** 10 July 2026 
 **Venue:** Satellite centre, Semmencheri, Chennai  
 **Organizer:** Department of Community Medicine, Chettinad Hospital and Research Institute
 
@@ -38,4 +38,4 @@ The flyer (`plastic-receipt-flyer.png`) was printed and distributed at the event
 After the campaign, the tool and flyer were shared via:
 - WhatsApp groups within the medical college community
 - Direct sharing of the TinyURL link
-- Reuse of the flyer template for a subsequent World Environment Day session
+- Reuse of the flyer after the event to spread awareness further and gather more responses
