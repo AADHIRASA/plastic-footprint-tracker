@@ -4,8 +4,7 @@
 A simple interactive tool that estimates daily single-use plastic footprint from 5 quick questions. Built with AI assistance for a community health awareness programme.
 
 Live tool: https://tinyurl.com/yh59y4x5
-Source code: https://aadhirasa.github.io/plastic-footprint-tracker/
-
+Source code: https://github.com/AADHIRASA/plastic-footprint-tracker
 ---
 
 ## What It Does
@@ -28,7 +27,7 @@ Open index.html in any browser, or scan the QR code on the flyer.
 ## Screenshots
 
 QR Flyer (Event Handout): plastic-receipt-flyer.png
-Web Receipt: web_receipt.png
+Web Receipt:  PR screen shot-4.png
 
 ## Documentation
 
