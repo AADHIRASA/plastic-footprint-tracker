@@ -5,6 +5,7 @@ A simple interactive tool that estimates daily single-use plastic footprint from
 
 Live tool: https://tinyurl.com/yh59y4x5
 Source code: https://github.com/AADHIRASA/plastic-footprint-tracker
+
 ---
 
 ## What It Does
