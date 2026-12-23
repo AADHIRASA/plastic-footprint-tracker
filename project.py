@@ -1,6 +1,7 @@
 """
 Plastic Awareness Footprint Calculator
-CS50x Final Project
+ Built for the community awareness programme 'Single-Use Plastics: Towards a Sustainable Future',
+applying programming skills learned in Harvard's CS50x course.
 
 This program asks the user a few questions about their daily
 single-use plastic consumption and estimates the associated
